@@ -5,6 +5,17 @@ All notable changes to [sciflux.tech](https://sciflux.tech) are documented in th
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+## [2.2.0] - 2026-11-27
+
+### Added
+- `robots.txt` blocking AI training and answer crawlers.
+- `data-nosnippet` on the About people section.
+
+### Changed
+- Partner strip on phones: each label sits on its own line, partners below it.
+
 ## [2.1.0] - 2026-11-07
 
 ### Added
@@ -49,5 +60,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 [^cookieless]: Approach from [Stack Overflow #71424887, answer 1](https://stackoverflow.com/questions/71424887/cookieless-google-analytics-v4-still-generates-ga-cookie).
 
+[Unreleased]: https://github.com/sjoemetsa/sciflux/compare/v2.2.0...HEAD
+[2.2.0]: https://github.com/sjoemetsa/sciflux/compare/v2.1.0...v2.2.0
 [2.1.0]: https://github.com/sjoemetsa/sciflux/compare/v2.0.0...v2.1.0
 [2.0.0]: https://github.com/sjoemetsa/sciflux/releases/tag/v2.0.0
